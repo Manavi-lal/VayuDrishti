@@ -1,6 +1,8 @@
+
 # VayuDrishti - Cyclone Detection, Tracking, Early Warning & Disaster-Response Decision Support
 
-SIH 2026 - PS SIH26070 - Team Runtime Rebels.
+An independently developed project focused on cyclone detection, tracking, early warning, and disaster-response decision support.
+
 Satellite/meteorological data -> **detect** -> **track & predict** -> **district risk** -> **alerts** -> **multilingual notifications** -> **relief planning**, in one web platform.
 
 > Decision-support software. It is **not** an official warning system and does not replace IMD / RSMC New Delhi or State/District Disaster Management Authorities. Out of the box it runs on **clearly labelled SYNTHETIC demo data**.
@@ -96,3 +98,4 @@ against nearby IBTrACS best-track records. Upload using these filenames, then cl
 The app will prefill the known timestamp, INSAT-3D/IMAGER/IR1 metadata and annotated centre; the event is shown
 as a candidate, not an authoritative identity. The sidecar does not provide full image bounds, so it does not
 make these differently sized images geographically alignable by itself.
+
