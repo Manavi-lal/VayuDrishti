@@ -1,0 +1,20 @@
+district,state,lat,lon,population,coastal,low_lying_index
+Puri,Odisha,19.81,85.83,1698730,1,0.7
+Khordha,Odisha,20.27,85.84,2251673,1,0.5
+Cuttack,Odisha,20.46,85.88,2624470,0,0.4
+Ganjam,Odisha,19.31,84.79,3520151,1,0.6
+Jagatsinghpur,Odisha,20.26,86.17,1136604,1,0.9
+Kendrapara,Odisha,20.50,86.42,1439891,1,0.9
+Bhadrak,Odisha,21.06,86.50,1506522,1,0.8
+Balasore,Odisha,21.49,86.93,2317419,1,0.8
+Srikakulam,Andhra Pradesh,18.30,83.90,2699471,1,0.5
+Visakhapatnam,Andhra Pradesh,17.69,83.22,4290589,1,0.4
+East Godavari,Andhra Pradesh,16.99,82.25,5154296,1,0.8
+Krishna,Andhra Pradesh,16.17,81.13,4529009,1,0.8
+Guntur,Andhra Pradesh,16.31,80.44,4889230,1,0.6
+Nellore,Andhra Pradesh,14.44,79.99,2966082,1,0.6
+Chennai,Tamil Nadu,13.08,80.27,4646732,1,0.5
+Kolkata,West Bengal,22.57,88.36,4496694,0,0.6
+Purba Medinipur,West Bengal,22.30,87.92,5095875,1,0.9
+South 24 Parganas,West Bengal,22.15,88.40,8161961,1,0.95
+Kachchh,Gujarat,23.25,69.67,2092371,1,0.6

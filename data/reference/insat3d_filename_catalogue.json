@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "description": "Filename-keyed sidecar metadata transcribed from the matching reference-panel images supplied in the INSAT-3D dataset ZIP. Positions/times are reference annotations, not pixel-derived georeferencing.",
+  "entries": {
+    "53_2": {
+      "filename": "53(2).jpg",
+      "timestamp_utc": "2021-05-15T02:30:00Z",
+      "satellite": "INSAT-3D",
+      "sensor": "IMAGER",
+      "channel": "IR1",
+      "centre_latlon": [
+        12.9,
+        72.6
+      ],
+      "centre_source": "matching reference-panel annotation (dataset sidecar; unverified)",
+      "event_name": "TAUKTAE",
+      "event_match": {
+        "source": "IBTrACS North Indian Ocean best-track CSV bundled with this project",
+        "matched_time_utc": "2021-05-15T03:00:00Z",
+        "matched_position": [
+          13.0,
+          72.9
+        ],
+        "distance_km": 34.3,
+        "time_difference_hours": 0.5,
+        "wmo_wind_kt": 40,
+        "usa_wind_kt": 53
+      }
+    },
+    "68_1": {
+      "filename": "68(1).jpg",
+      "timestamp_utc": "2021-05-16T03:00:00Z",
+      "satellite": "INSAT-3D",
+      "sensor": "IMAGER",
+      "channel": "IR1",
+      "centre_latlon": [
+        15.15,
+        72.9
+      ],
+      "centre_source": "matching reference-panel annotation (dataset sidecar; unverified)",
+      "event_name": "TAUKTAE",
+      "event_match": {
+        "source": "IBTrACS North Indian Ocean best-track CSV bundled with this project",
+        "matched_time_utc": "2021-05-16T03:00:00Z",
+        "matched_position": [
+          15.4,
+          72.8
+        ],
+        "distance_km": 29.7,
+        "time_difference_hours": 0.0,
+        "wmo_wind_kt": 70,
+        "usa_wind_kt": 85
+      }
+    },
+    "86_2": {
+      "filename": "86(2).jpg",
+      "timestamp_utc": "2021-05-17T03:00:00Z",
+      "satellite": "INSAT-3D",
+      "sensor": "IMAGER",
+      "channel": "IR1",
+      "centre_latlon": [
+        18.9,
+        71.4
+      ],
+      "centre_source": "matching reference-panel annotation (dataset sidecar; unverified)",
+      "event_name": "TAUKTAE",
+      "event_match": {
+        "source": "IBTrACS North Indian Ocean best-track CSV bundled with this project",
+        "matched_time_utc": "2021-05-17T03:00:00Z",
+        "matched_position": [
+          18.8,
+          71.6
+        ],
+        "distance_km": 23.8,
+        "time_difference_hours": 0.0,
+        "wmo_wind_kt": 100,
+        "usa_wind_kt": 120
+      }
+    },
+    "82_1": {
+      "filename": "82(1).jpg",
+      "timestamp_utc": "2021-05-17T09:29:00Z",
+      "satellite": "INSAT-3D",
+      "sensor": "IMAGER",
+      "channel": "IR1",
+      "centre_latlon": [
+        19.8,
+        71.3
+      ],
+      "centre_source": "matching reference-panel annotation (dataset sidecar; unverified)",
+      "event_name": "TAUKTAE",
+      "event_match": {
+        "source": "IBTrACS North Indian Ocean best-track CSV bundled with this project",
+        "matched_time_utc": "2021-05-17T09:00:00Z",
+        "matched_position": [
+          19.6,
+          71.4
+        ],
+        "distance_km": 24.5,
+        "time_difference_hours": 0.48,
+        "wmo_wind_kt": 100,
+        "usa_wind_kt": 110
+      }
+    }
+  }
+}

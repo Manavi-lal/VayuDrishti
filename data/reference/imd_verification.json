@@ -1,0 +1,9 @@
+{
+  "source": "IMD RSMC New Delhi - Annual Cyclone Forecast Verification 2024, Sec. 3.1 (Fig. 16a track, Fig. 17a intensity)",
+  "url": "https://rsmcnewdelhi.imd.gov.in/uploads/Annual_Veri_2024.pdf",
+  "retrieved": "2026-11-28",
+  "note_on_retrieval": "Values were read from the report through an automated page summary; confirm against the PDF before citing externally.",
+  "track_error_km": {"2024": {"24": 66, "48": 84, "72": 116}, "2019_2023_avg": {"24": 72, "48": 112, "72": 156}},
+  "wind_abs_error_kt": {"2024": {"24": 4, "48": 5, "72": 5}, "2019_2023_avg": {"24": 7, "48": 10, "72": 14}},
+  "caveat": "Not like-for-like with VayuDrishti's test set: IMD verifies operational forecasts for named cyclonic storms using NWP and real-time analyses; VayuDrishti's test mixes depressions and storms and uses revised best-track inputs. Treat as a rough yardstick: the statistical model is clearly less accurate than the official forecast."
+}

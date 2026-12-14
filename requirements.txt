@@ -1,0 +1,26 @@
+# Core (tested with these versions; newer should work)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
+starlette>=0.37
+uvicorn>=0.29
+python-multipart>=0.0.9
+requests>=2.31
+openpyxl>=3.1
+pillow>=10.0
+tifffile>=2024.1
+opencv-python-headless>=4.8
+scikit-image>=0.22
+pytest>=8.0
+
+# Optional: legacy Streamlit prototype (app/streamlit_app.py)
+# streamlit
+# plotly
+
+# Optional: not required by the current build
+# torch torchvision pillow     -> src/detect/segment.py (DeepLabV3 training script, untested here)
+# xarray netCDF4 cfgrib rasterio geopandas  -> NetCDF/GRIB/GeoTIFF + real district polygons
+
+# Optional OCR of visible satellite headers/footers (also install the Tesseract OCR executable)
+pytesseract>=0.3.10

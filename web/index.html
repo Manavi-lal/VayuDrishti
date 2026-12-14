@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VayuDrishti - Cyclone Early Warning</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">&#x1F300;</span><div><b>VayuDrishti</b><small>Cyclone detection &amp; early-warning decision support</small></div></div>
+  <nav id="nav"></nav>
+  <div class="who">
+    <select id="cycSel" title="Cyclone system"></select>
+    <span id="whoami"></span>
+    <button id="loginBtn" class="btn sm">Sign in</button>
+  </div>
+</header>
+<div id="banner" class="banner"></div>
+<main id="view" aria-live="polite">Loading&hellip;</main>
+<footer>Model-based decision support. <b>Not an official warning and not a replacement for IMD / RSMC New Delhi or State/District Disaster Management Authorities.</b>
+  Always follow official instructions.</footer>
+
+<dialog id="authDlg">
+  <form method="dialog" id="loginForm">
+    <h3>Sign in</h3>
+    <label>Email<input name="email" type="email" required autocomplete="username"></label>
+    <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+    <p id="authMsg" class="err"></p>
+    <div class="row"><button class="btn" value="login">Sign in</button>
+      <button class="btn ghost" type="button" id="regBtn">Create public account</button>
+      <button class="btn ghost" type="button" id="closeAuth">Close</button></div>
+  </form>
+</dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
